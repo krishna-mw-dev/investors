@@ -1,0 +1,35 @@
+{
+  "label": "Client Stories",
+  "title": {
+    "line1": "What Our",
+    "italic": "Clients",
+    "line2": "Say"
+  },
+  "description": "Over a decade of building trust — one family, one property, one dream at a time. Here's what our clients have to say about their experience with The Investors Planet.",
+  "items": [
+    {
+      "name": "Ms. Priya",
+      "role": "Entrepreneur",
+      "image": "https://www.theinvestorsplanet.com/investorsplanet.png",
+      "quote": "Team Investors Planet are loaded with years of real estate experience! They found our dream house in Dehradun with a magnificent view of the Sivalik Hills. I have already recommended them to all my connections."
+    },
+    {
+      "name": "Priyadarshi Ashok",
+      "role": "Lamane Infrastructure Pvt. Ltd.",
+      "image": "https://www.theinvestorsplanet.com/assets/images/testimonial-image.png",
+      "quote": "Ritesh Dhiman and his team have been working in close association with me for years. The one thing that hasn't changed is the level of commitment they put into making every deal go through."
+    },
+    {
+      "name": "Preeti Bisht",
+      "role": "Entrepreneur, Dubai UAE",
+      "image": "https://www.theinvestorsplanet.com/investorsplanet.png",
+      "quote": "The team at Investors Planet made property buying a cakewalk — even helping me convince my family in Dubai. Their sincere guidance and honest approach made us happy homeowners."
+    },
+    {
+      "name": "Rajeev Lonial",
+      "role": "CEO, Dixon Technologies India Ltd.",
+      "image": "https://www.theinvestorsplanet.com/assets/images/testimonial-image.png",
+      "quote": "The house hunting, otherwise a tiresome chore, turned into an interesting learning experience — thanks to the warm personal touch by Ritesh and team. My family is so happy in our wonderful new apartment."
+    }
+  ]
+}

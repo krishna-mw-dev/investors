@@ -1,0 +1,27 @@
+  .cursor-main {
+    pointer-events: none;
+    position: fixed;
+    z-index: 9999;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-copper-bright);
+    will-change: transform, width, height;
+    transition: width 0.2s ease, height 0.2s ease;
+    top: 0;
+    left: 0;
+  }
+
+  .cursor-ring {
+    pointer-events: none;
+    position: fixed;
+    z-index: 9998;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid rgba(184, 115, 51, 0.5);
+    will-change: transform, width, height;
+    transition: width 0.25s ease, height 0.25s ease;
+    top: 0;
+    left: 0;
+  }

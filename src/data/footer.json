@@ -1,0 +1,39 @@
+{
+  "brand": {
+    "title": "The Investors Planet",
+    "sub": "Premium Real Estate · Est. 2013",
+    "description": "Connecting families and investors with exceptional properties across Uttarakhand and UAE. Built on trust, driven by results, powered by people."
+  },
+  "footerLinks": {
+    "properties": [
+      { "name": "Dehradun", "href": "https://www.theinvestorsplanet.com/property-in-dehradun.php" },
+      { "name": "UAE / Dubai", "href": "https://www.theinvestorsplanet.com/best-property-in-dubai.php" },
+      { "name": "The Landmark", "href": "https://thelandmark.in/" },
+      { "name": "For Lease", "href": "https://www.theinvestorsplanet.com/properties-for-lease.php" },
+      { "name": "For Landlords", "href": "https://www.theinvestorsplanet.com/landlords-investors.php" }
+    ],
+    "company": [
+      { "name": "About Us", "href": "https://www.theinvestorsplanet.com/about.php" },
+      { "name": "Media Gallery", "href": "https://www.theinvestorsplanet.com/media-gallery.php" },
+      { "name": "Careers", "href": "https://www.theinvestorsplanet.com/careers.php" },
+      { "name": "Contact", "href": "https://www.theinvestorsplanet.com/contact.php" }
+    ],
+    "contact": [
+      { "name": "+91 7060 506 818", "href": "tel:+917060506818" },
+      { "name": "info@theinvestorsplanet.com", "href": "mailto:info@theinvestorsplanet.com" },
+      { "name": "Dehradun Office", "href": "https://maps.app.goo.gl/gzUKqUQVTwqYjF2u5" },
+      { "name": "WhatsApp Us", "href": "whatsapp://send?phone=+917060506818" }
+    ]
+  },
+  "socials": [
+    { "name": "f", "href": "https://www.facebook.com/The-Investors-Planet-112622077084537/" },
+    { "name": "ig", "href": "https://www.instagram.com/investors.planet20/" },
+    { "name": "tw", "href": "https://twitter.com/InvestorsPlane2" },
+    { "name": "in", "href": "https://www.linkedin.com/in/investors-planet-3b967b1a8/" },
+    { "name": "yt", "href": "https://www.youtube.com/channel/UCwg5IcDlJ2gLP6llyMi8nYA" }
+  ],
+  "legal": {
+    "copyright": "© 2025 The Investors Planet. All rights reserved.",
+    "crafted": "Crafted with ♥ in Dehradun"
+  }
+}

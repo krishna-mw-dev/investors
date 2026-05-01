@@ -1,0 +1,40 @@
+  .cta-section {
+    @apply bg-navy py-24 md:py-36 px-5 md:px-20 text-center relative overflow-hidden;
+  }
+
+  .cta-gradient {
+    @apply absolute inset-0 bg-[radial-gradient(ellipse_at_50%_100%,_rgba(184,115,51,0.08)_0%,_transparent_65%)] pointer-events-none;
+  }
+
+  .cta-bg-text {
+    @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 font-bebas text-[18vw] text-copper/[0.03] whitespace-nowrap pointer-events-none;
+    letter-spacing: var(--letter-spacing-widest);
+  }
+
+  .cta-container {
+    @apply relative z-[1];
+  }
+
+  .cta-title {
+    @apply font-playfair text-[clamp(2.5rem,5vw,4.5rem)] font-medium mb-4;
+  }
+
+  .cta-desc {
+    @apply text-[0.95rem] text-platinum-dim max-w-[480px] mx-auto mb-10 leading-[1.8] font-light;
+  }
+
+  .cta-form {
+    @apply flex flex-col md:flex-row max-w-[460px] mx-auto mb-8;
+  }
+
+  .cta-input {
+    @apply flex-1 bg-white/[0.04] border border-copper/20 md:border-r-0 p-4 text-platinum font-outfit text-[0.88rem] outline-none transition-colors duration-300 focus:border-copper;
+  }
+
+  .cta-submit {
+    @apply bg-gradient-to-br from-copper to-copper-light border-none text-navy px-7 py-4 font-outfit text-[0.65rem] tracking-[0.2em] uppercase font-semibold cursor-pointer transition-all duration-300 whitespace-nowrap hover:opacity-90 hover:translate-x-[2px] mt-4 md:mt-0;
+  }
+
+  .cta-links {
+    @apply flex flex-wrap gap-6 justify-center;
+  }

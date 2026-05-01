@@ -1,0 +1,22 @@
+{
+  "label": "Dehradun's Premier Real Estate Consultancy",
+  "title": {
+    "line1": "Find Your",
+    "line2": "Perfect",
+    "line3": "Property"
+  },
+  "description": "Since 2013, The Investors Planet has been guiding families and investors to their ideal homes — from the foothills of the Himalayas to the skylines of Dubai.",
+  "buttons": [
+    { "text": "Explore Properties", "href": "#properties", "type": "solid" },
+    { "text": "📞 +91 7060 506 818", "href": "tel:+917060506818", "type": "line" }
+  ],
+  "images": {
+    "main": "https://www.theinvestorsplanet.com/properties-image/11.jpg",
+    "sub": "https://www.theinvestorsplanet.com/properties-image/the-investors-planet.jpg"
+  },
+  "stats": {
+    "value": "500+",
+    "label": "Happy Families"
+  },
+  "scrollText": "Scroll Down"
+}

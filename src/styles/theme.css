@@ -1,0 +1,40 @@
+@theme {
+  --color-navy: #0a0f1e;
+  --color-navy2: #0e1428;
+  --color-navy3: #131929;
+  --color-navy4: #1a2238;
+  --color-copper: #b87333;
+  --color-copper-light: #d4956a;
+  --color-copper-bright: #e8a87c;
+  --color-platinum: #e8e8f0;
+  --color-platinum-dim: #9a9aaa;
+  --color-platinum-muted: #4a4a5a;
+  --color-platinum-dark: #1e1e2e;
+  --color-rose: #c0697a;
+  --color-rose-dim: #8a3a4a;
+  --color-ivory: #f5f0e8;
+
+  --font-playfair: "Playfair Display", serif;
+  --font-outfit: "Outfit", sans-serif;
+  --font-bebas: "Bebas Neue", sans-serif;
+
+  --letter-spacing-widest: 0.15em;
+  --letter-spacing-extra: 0.5em;
+}
+
+@utility tracking-widest {
+  letter-spacing: var(--letter-spacing-widest);
+}
+
+@utility tracking-extra {
+  letter-spacing: var(--letter-spacing-extra);
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+

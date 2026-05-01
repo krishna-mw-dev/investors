@@ -1,0 +1,54 @@
+  .svc-section {
+    @apply relative overflow-hidden bg-navy px-5 md:px-20 py-28;
+  }
+
+  .svc-gradient-bg {
+    @apply absolute -top-[200px] -right-[200px] w-[600px] h-[600px] bg-[radial-gradient(circle,_rgba(184,115,51,0.06)_0%,_transparent_70%)] pointer-events-none;
+  }
+
+  .svc-grid {
+    @apply grid lg:grid-cols-[1fr_2fr] gap-20 items-start mt-12;
+  }
+
+  .svc-sticky-content {
+    @apply lg:sticky lg:top-24;
+  }
+
+  .svc-para {
+    @apply mt-6 text-[0.9rem] text-platinum-dim leading-[1.8] font-light;
+  }
+
+  .svc-img {
+    @apply w-full h-[300px] md:h-[420px] object-cover mt-8;
+  }
+
+  .svc-items-grid {
+    @apply grid md:grid-cols-2 gap-0;
+  }
+
+  .svc-item {
+    @apply p-10 border border-white/5 relative overflow-hidden transition-colors duration-400 cursor-default hover:bg-copper/5;
+  }
+
+  .svc-num {
+    @apply absolute top-6 right-6 font-bebas text-[2.5rem] text-copper/10 leading-none;
+  }
+
+  .svc-icon {
+    @apply text-3xl mb-5;
+  }
+
+  .svc-title {
+    @apply font-playfair text-[1.15rem] mb-3 text-platinum;
+  }
+
+  .svc-desc {
+    @apply text-[0.82rem] text-platinum-muted leading-[1.75] font-light;
+  }
+
+  .svc-border-anim {
+    @apply absolute left-0 bottom-0 w-0 h-[2px] bg-gradient-to-r from-copper to-copper-bright transition-all duration-500;
+  }
+  .svc-item:hover .svc-border-anim {
+    @apply w-full;
+  }

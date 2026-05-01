@@ -1,0 +1,48 @@
+{
+  "title": {
+    "line1": "Expert",
+    "italic": "Services",
+    "line2": "For Every",
+    "line3": "Need"
+  },
+  "description": "From buying and selling to full property management — we cover every aspect of your real estate journey with dedication and expertise.",
+  "image": "https://www.theinvestorsplanet.com/properties-image/box.jpg",
+  "items": [
+    {
+      "num": "01",
+      "icon": "🏠",
+      "title": "Property Sales",
+      "desc": "Expert guidance through buying and selling. We connect the right people with the right properties — seamlessly."
+    },
+    {
+      "num": "02",
+      "icon": "📊",
+      "title": "Investment Advisory",
+      "desc": "Strategic investment guidance backed by deep market knowledge. Maximise your real estate portfolio returns."
+    },
+    {
+      "num": "03",
+      "icon": "🔑",
+      "title": "Property Management",
+      "desc": "End-to-end management for landlords — minimal vacancies, strong rental yields, proactive tenant care."
+    },
+    {
+      "num": "04",
+      "icon": "🔍",
+      "title": "House-Hunters Team",
+      "desc": "Our dedicated team hunts for your ideal property and alerts you the moment it's found — no effort needed."
+    },
+    {
+      "num": "05",
+      "icon": "🌍",
+      "title": "UAE / Dubai Projects",
+      "desc": "Premium international investment opportunities in Dubai — curated for Indian investors seeking global exposure."
+    },
+    {
+      "num": "06",
+      "icon": "📋",
+      "title": "Market Valuation",
+      "desc": "Accurate, up-to-date property valuations from agents who know every micro-market in Dehradun."
+    }
+  ]
+}

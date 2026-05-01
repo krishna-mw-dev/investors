@@ -1,0 +1,21 @@
+  .pre-container {
+    @apply fixed inset-0 bg-navy z-[10000] flex flex-col items-center justify-center gap-10;
+  }
+
+  .pre-logo {
+    @apply font-bebas text-[3rem] text-copper-bright;
+    letter-spacing: var(--letter-spacing-widest);
+  }
+
+  .pre-subtitle {
+    @apply text-[0.65rem] uppercase text-platinum-dim font-outfit font-light;
+    letter-spacing: var(--letter-spacing-extra);
+  }
+
+  .pre-line-wrapper {
+    @apply w-[180px] h-[1px] bg-platinum-dark overflow-hidden relative;
+  }
+
+  .pre-line-anim {
+    @apply absolute inset-0 bg-gradient-to-r from-copper to-copper-bright;
+  }

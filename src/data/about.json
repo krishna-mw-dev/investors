@@ -1,0 +1,25 @@
+{
+  "images": {
+    "primary": "https://www.theinvestorsplanet.com/properties-image/key.jpg",
+    "secondary": "https://www.theinvestorsplanet.com/properties-image/landlords-investors.jpg"
+  },
+  "founded": "2013",
+  "title": {
+    "line1": "Real Estate",
+    "line2": "Done",
+    "italic": "Right"
+  },
+  "paragraphs": [
+    "At The Investors Planet, we believe a property is more than four walls — it's where life unfolds. Since 2013, our expert consultants have guided hundreds of families through Uttarakhand's thriving real estate landscape with honesty, insight, and care.",
+    "With deep-rooted expertise in Dehradun and an expanding international reach in UAE, we make complex property decisions feel effortless — every step of the way."
+  ],
+  "stats": [
+    { "value": "12+", "label": "Years Active" },
+    { "value": "500+", "label": "Families Housed" },
+    { "value": "100%", "label": "RERA Certified" }
+  ],
+  "cta": {
+    "text": "Book Free Consultation",
+    "href": "tel:+917060506818"
+  }
+}

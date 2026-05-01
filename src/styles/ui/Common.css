@@ -1,0 +1,30 @@
+  .btn-solid {
+    @apply bg-gradient-to-br from-copper to-copper-light text-navy px-[2.2rem] py-[0.9rem] cursor-pointer font-outfit text-[0.7rem] tracking-[0.2em] uppercase font-semibold transition-all duration-300 inline-block;
+    clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  }
+  .btn-solid:hover {
+    @apply -translate-y-[3px] shadow-[0_16px_40px_rgba(184,115,51,0.3)];
+  }
+  .btn-line {
+    @apply bg-transparent border text-white px-[2.2rem] py-[0.9rem] cursor-pointer font-outfit text-[0.7rem] tracking-[0.2em] uppercase transition-all duration-300 inline-flex items-center gap-[0.6rem];
+    border-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  .btn-line:hover {
+    @apply border-copper-bright text-copper-bright;
+    background: rgba(184, 115, 51, 0.1);
+  }
+
+  .sec-label {
+    @apply text-[0.6rem] tracking-[0.45em] uppercase text-copper font-light mb-4 flex items-center gap-4;
+  }
+  .sec-label::after {
+    @apply content-[''] flex-1 max-w-[40px] h-[1px] bg-copper;
+  }
+  .sec-h2 {
+    @apply font-playfair text-[clamp(2.2rem,4vw,3.8rem)] font-medium leading-[1.1];
+  }
+  .sec-h2 em {
+    @apply not-italic text-copper-bright italic;
+  }

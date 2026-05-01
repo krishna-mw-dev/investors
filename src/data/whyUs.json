@@ -1,0 +1,34 @@
+{
+  "title": {
+    "line1": "Built on",
+    "italic": "Trust",
+    "line2": "& Results"
+  },
+  "badge": {
+    "value": "12+",
+    "label": "Years Serving Dehradun"
+  },
+  "image": "https://www.theinvestorsplanet.com/properties-image/hr.jpg",
+  "reasons": [
+    {
+      "icon": "🏅",
+      "title": "Boutique, Client-First Approach",
+      "desc": "Unlike large agencies, we give every client dedicated, personalised attention. Your investment is our priority, not just another transaction."
+    },
+    {
+      "icon": "✅",
+      "title": "100% RERA-Certified Properties",
+      "desc": "Every property we deal in is fully RERA certified — ensuring legal compliance, transparency, and complete peace of mind for buyers."
+    },
+    {
+      "icon": "🌍",
+      "title": "India + UAE Coverage",
+      "desc": "Rooted in Dehradun with a growing presence in UAE. Local expertise, global reach — for investors with vision beyond borders."
+    },
+    {
+      "icon": "📞",
+      "title": "Post-Sale Support & Management",
+      "desc": "Our relationship doesn't end at the handshake. We offer full property management so you can live abroad while we care for your investment."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+.social-sidebar {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s ease;
+}
+
+.social-sidebar-label {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-size: 0.5rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: #9a9aaa;
+  margin-bottom: 10px;
+  font-weight: 300;
+}
+
+.social-sidebar-icons {
+  display: flex;
+  flex-direction: column;
+  background: rgba(14, 20, 40, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(184, 115, 51, 0.15);
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  overflow: hidden;
+}
+
+.social-sidebar-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: #9a9aaa;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.social-sidebar-link::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--social-color);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.social-sidebar-link:hover {
+  color: #fff;
+}
+
+.social-sidebar-link:hover::before {
+  opacity: 1;
+}
+
+.social-sidebar-link svg {
+  position: relative;
+  z-index: 1;
+}
+
+.social-sidebar-link + .social-sidebar-link {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+@media (max-width: 768px) {
+  .social-sidebar {
+    top: auto;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    transform: translateX(0);
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .social-sidebar-label {
+    display: none;
+  }
+
+  .social-sidebar-icons {
+    flex-direction: row;
+    width: 100%;
+    border-radius: 0;
+    border: none;
+    border-top: 1px solid rgba(184, 115, 51, 0.15);
+    justify-content: center;
+  }
+
+  .social-sidebar-link {
+    width: 48px;
+    height: 46px;
+    flex: 1;
+    max-width: 64px;
+  }
+
+  .social-sidebar-link + .social-sidebar-link {
+    border-top: none;
+    border-left: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}

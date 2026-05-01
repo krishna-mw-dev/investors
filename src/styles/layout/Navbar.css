@@ -1,0 +1,55 @@
+  .nav-bar {
+    @apply fixed top-0 left-0 right-0 z-[1000] flex items-center justify-between px-5 md:px-20 transition-all duration-500;
+  }
+
+  .nav-bar-stuck {
+    @apply bg-navy/95 backdrop-blur-[20px] py-4 border-b border-copper/15;
+  }
+
+  .nav-bar-normal {
+    @apply py-7;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.4) 0%, transparent 100%);
+  }
+
+  .nav-brand {
+    @apply flex flex-col gap-[2px] no-underline;
+  }
+
+  .nav-brand-main {
+    @apply font-bebas text-[1.4rem] text-platinum;
+    letter-spacing: var(--letter-spacing-widest);
+  }
+
+  .nav-brand-sub {
+    @apply text-[0.5rem] uppercase text-copper font-light;
+    letter-spacing: var(--letter-spacing-extra);
+  }
+
+  .nav-links-desktop {
+    @apply hidden lg:flex list-none gap-10 items-center;
+  }
+
+  .nav-link-item {
+    @apply text-[0.72rem] tracking-[0.18em] uppercase no-underline font-normal transition-colors duration-300 hover:text-copper-bright;
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  .nav-mobile-toggle {
+    @apply lg:hidden flex flex-col gap-[5px] cursor-pointer;
+  }
+
+  .nav-toggle-bar {
+    @apply w-[26px] h-[1px] bg-platinum block;
+  }
+
+  .nav-mobile-menu {
+    @apply fixed inset-0 bg-navy/99 z-[999] flex flex-col items-center justify-center gap-8;
+  }
+
+  .nav-mobile-close {
+    @apply absolute top-8 right-8 bg-none border-none text-platinum text-[1.8rem] cursor-pointer;
+  }
+
+  .nav-mobile-link {
+    @apply font-playfair text-[2.2rem] text-platinum no-underline italic transition-colors duration-300 hover:text-copper-bright;
+  }

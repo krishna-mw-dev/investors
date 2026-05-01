@@ -1,0 +1,18 @@
+{
+  "label": "Start Your Journey",
+  "bgText": "TIP",
+  "title": {
+    "line1": "Ready to Find",
+    "line2": "Your",
+    "italic": "Dream Property?"
+  },
+  "description": "Join hundreds of families who made the smart move with The Investors Planet. Leave your number and we'll call you back within hours.",
+  "inputPlaceholder": "Enter your phone number...",
+  "buttonText": "Call Me Back",
+  "successMessage": "Thank you! Our team will call you within a few hours.",
+  "links": [
+    { "text": "Call: +91 7060 506 818", "href": "tel:+917060506818", "type": "solid" },
+    { "text": "UAE Properties ↗", "href": "https://www.theinvestorsplanet.com/best-property-in-dubai.php", "type": "line" },
+    { "text": "The Landmark ↗", "href": "https://thelandmark.in/", "type": "line" }
+  ]
+}

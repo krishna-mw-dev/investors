@@ -1,0 +1,63 @@
+{
+  "label": "Our Portfolio",
+  "title": {
+    "line1": "Featured",
+    "italic": "Properties"
+  },
+  "tabs": ["All", "Dehradun", "UAE", "Ready to Move"],
+  "viewAll": {
+    "text": "View All ↗",
+    "href": "https://www.theinvestorsplanet.com/property-in-dehradun.php"
+  },
+  "items": [
+    {
+      "name": "Vanshika Greens",
+      "location": "Rajpur Sahastradhara Link Road, Dehradun",
+      "status": "Possession Soon · MDDA Approved",
+      "tag": "RERA Certified",
+      "image": "https://www.theinvestorsplanet.com/properties-image/a126.jpg",
+      "link": "#",
+      "featured": true
+    },
+    {
+      "name": "Imperial Heights",
+      "location": "Mussoorie Road, Dehradun",
+      "status": "Ready to Move",
+      "tag": "RERA Certified",
+      "image": "https://www.theinvestorsplanet.com/properties-image/11.jpg",
+      "link": "https://www.theinvestorsplanet.com/imperial-height.php"
+    },
+    {
+      "name": "Pushpanjali Upscale Living",
+      "location": "2/3 Tegbahdur Road, Dalanwala",
+      "status": "Ready to Move",
+      "tag": "RERA Certified",
+      "image": "https://www.theinvestorsplanet.com/properties-image/pushpanjali-image.jpg",
+      "link": "https://www.theinvestorsplanet.com/pushpanjali-upscale-living.php"
+    },
+    {
+      "name": "Eminent Heights",
+      "location": "11 Balbir Road, Dalanwala, Dehradun",
+      "status": "Ready to Move",
+      "tag": "RERA Certified",
+      "image": "https://www.theinvestorsplanet.com/properties-image/imini-height.jpg",
+      "link": "https://www.theinvestorsplanet.com/eminent-heights.php"
+    },
+    {
+      "name": "Pacific Hills",
+      "location": "Mussoorie Diversion, Dehradun",
+      "status": "Ready to Move",
+      "tag": "RERA Certified",
+      "image": "https://www.theinvestorsplanet.com/properties-image/pacific-hillk.jpg",
+      "link": "https://www.theinvestorsplanet.com/pacific-hills.php"
+    },
+    {
+      "name": "Arcadia Hillocks",
+      "location": "Mussoorie Road, Dehradun",
+      "status": "Ready to Move",
+      "tag": "RERA Certified",
+      "image": "https://www.theinvestorsplanet.com/properties-image/arcadia-hills.jpg",
+      "link": "https://www.theinvestorsplanet.com/arcadia-hillocks.php"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+  .why-section {
+    @apply relative overflow-hidden bg-navy grid lg:grid-cols-2 gap-24 items-center px-5 md:px-20 py-28;
+  }
+
+  .why-visuals {
+    @apply relative h-[380px] md:h-[560px];
+  }
+
+  .why-img {
+    @apply w-full h-full object-cover;
+  }
+
+  .why-badge {
+    @apply absolute bottom-8 -left-8 bg-navy2 border border-copper/25 p-7 md:px-8 md:py-7 max-w-[220px];
+  }
+
+  .why-badge-val {
+    @apply font-bebas text-[3rem] text-copper-bright leading-none;
+  }
+
+  .why-badge-label {
+    @apply text-[0.65rem] text-platinum-dim uppercase tracking-[0.2em] mt-1;
+  }
+
+  .why-globe-wrapper {
+    @apply hidden md:block absolute top-4 -right-12 w-40 h-40;
+  }
+
+  .why-row {
+    @apply flex gap-6 items-start py-8 border-b border-white/5 last:border-none cursor-default transition-colors duration-300 hover:bg-copper/5 px-2;
+  }
+
+  .why-icon-box {
+    @apply w-11 h-11 border border-copper/30 flex items-center justify-center text-lg shrink-0 transition-colors duration-300;
+  }
+
+  .why-item-title {
+    @apply font-playfair text-[1.05rem] text-platinum mb-2;
+  }
+
+  .why-item-desc {
+    @apply text-[0.82rem] text-platinum-muted leading-[1.75] font-light;
+  }

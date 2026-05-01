@@ -1,0 +1,26 @@
+{
+  "label": "Visit Us",
+  "title": {
+    "line1": "Our",
+    "italic": "Office"
+  },
+  "address": {
+    "label": "Office Address",
+    "name": "The Investors Planet",
+    "street": "Mussoorie Road, Dehradun",
+    "region": "Uttarakhand, India"
+  },
+  "contacts": [
+    { "icon": "📞", "text": "+91 7060 506 818", "href": "tel:+917060506818" },
+    { "icon": "✉️", "text": "info@theinvestorsplanet.com", "href": "mailto:info@theinvestorsplanet.com" },
+    { "icon": "📍", "text": "Get Directions on Google Maps", "href": "https://maps.app.goo.gl/gzUKqUQVTwqYjF2u5" },
+    { "icon": "f", "text": "Facebook Page", "href": "https://www.facebook.com/The-Investors-Planet-112622077084537/" },
+    { "icon": "ig", "text": "@investors.planet20", "href": "https://www.instagram.com/investors.planet20/" }
+  ],
+  "cta": {
+    "text": "Book a Consultation",
+    "href": "tel:+917060506818"
+  },
+  "mapUrl": "https://maps.google.com/maps?q=Mussoorie+Road+Dehradun&output=embed",
+  "mapLabel": "The Investors Planet · Dehradun HQ"
+}

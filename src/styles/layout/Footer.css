@@ -1,0 +1,53 @@
+  .footer-container {
+    @apply bg-navy2 border-t border-copper/10 pt-16 pb-8 px-5 md:px-20;
+  }
+
+  .footer-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1.2fr] gap-16 pb-12 border-b border-white/5 mb-8;
+  }
+
+  .footer-brand-title {
+    @apply font-bebas text-[1.5rem] text-platinum block;
+    letter-spacing: var(--letter-spacing-widest);
+  }
+
+  .footer-brand-sub {
+    @apply text-[0.5rem] text-copper uppercase mb-4 block;
+    letter-spacing: var(--letter-spacing-extra);
+  }
+
+  .footer-brand-desc {
+    @apply text-[0.82rem] text-platinum-muted leading-[1.75] font-light max-w-[260px];
+  }
+
+  .footer-social-flex {
+    @apply flex gap-[0.8rem] mt-6;
+  }
+
+  .footer-social-link {
+    @apply w-[34px] h-[34px] border border-copper/20 flex items-center justify-center text-[0.8rem] text-platinum-dim no-underline transition-all duration-300 hover:border-copper hover:text-copper;
+  }
+
+  .footer-col-title {
+    @apply text-[0.6rem] tracking-[0.35em] uppercase text-copper mb-6 font-semibold;
+  }
+
+  .footer-links-list {
+    @apply list-none flex flex-col gap-[0.8rem];
+  }
+
+  .footer-link {
+    @apply text-[0.82rem] text-platinum-muted no-underline transition-colors duration-300 hover:text-copper-bright font-light;
+  }
+
+  .footer-bottom {
+    @apply flex flex-col md:flex-row justify-between items-center gap-4;
+  }
+
+  .footer-copyright {
+    @apply text-[0.72rem] text-platinum-muted;
+  }
+
+  .footer-crafted {
+    @apply text-[0.65rem] text-platinum-muted;
+  }

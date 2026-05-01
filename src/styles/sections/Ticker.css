@@ -1,0 +1,15 @@
+  .ticker-section {
+    @apply bg-navy4 border-y border-copper/20 py-4 overflow-hidden;
+  }
+
+  .ticker-scroll {
+    @apply flex gap-20 whitespace-nowrap animate-[tickScroll_20s_linear_infinite] w-max;
+  }
+
+  .ticker-item {
+    @apply text-[0.62rem] tracking-[0.3em] uppercase text-platinum-dim flex items-center gap-6 shrink-0;
+  }
+
+  .ticker-dot {
+    @apply text-copper text-[0.5rem];
+  }

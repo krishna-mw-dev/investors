@@ -1,0 +1,50 @@
+  .loc-section {
+    @apply bg-navy2 grid lg:grid-cols-2 min-h-[65vh] p-0;
+  }
+
+  .loc-content {
+    @apply p-10 md:p-20 flex flex-col justify-center gap-8;
+  }
+
+  .loc-address-card {
+    @apply bg-navy3 border border-copper/15 p-7 md:p-8;
+  }
+
+  .loc-address-label {
+    @apply text-[0.58rem] tracking-[0.4em] uppercase text-copper mb-3;
+  }
+
+  .loc-address-text {
+    @apply text-[0.9rem] text-platinum-dim leading-[1.7] font-light;
+  }
+
+  .loc-contacts-list {
+    @apply flex flex-col gap-4;
+  }
+
+  .loc-contact-item {
+    @apply flex items-center gap-4 text-[0.88rem] text-platinum-dim no-underline transition-colors duration-300 hover:text-copper-bright font-light;
+  }
+
+  .loc-contact-icon {
+    @apply w-9 h-9 border border-copper/25 flex items-center justify-center text-[0.9rem] shrink-0;
+  }
+
+  .loc-map-container {
+    @apply relative overflow-hidden h-[400px] lg:h-auto;
+  }
+
+  .loc-map-badge {
+    @apply absolute top-8 left-8 z-10 bg-navy/92 border border-copper px-6 py-3 backdrop-blur-[10px];
+  }
+
+  .loc-map-badge-text {
+    @apply text-[0.58rem] tracking-[0.3em] uppercase text-copper m-0;
+  }
+
+  .loc-iframe {
+    @apply w-full h-full border-none grayscale-[100%] contrast-[1.1] brightness-[0.6] hue-rotate-[175deg] transition-all duration-500;
+  }
+  .loc-map-container:hover .loc-iframe {
+    @apply grayscale-[70%] brightness-[0.8] hue-rotate-[160deg];
+  }
